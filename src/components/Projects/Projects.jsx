@@ -74,7 +74,7 @@ function Projects() {
             <div className="project-actions">
               {isLive ? (
                 <a
-                  className="button button--secondary"
+                  className="button button--live"
                   href={project.url}
                   target="_blank"
                   rel="noreferrer"
