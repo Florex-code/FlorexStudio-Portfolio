@@ -135,4 +135,5 @@ export const contactData = {
     'Available for select collaborations and digital product builds. Let’s turn your brand direction into a polished online experience.',
   cta: 'Contact FlorexStudio',
   email: 'florexstudio.ng@gmail.com',
+  phone: '+2349138465408',
 }

@@ -11,6 +11,8 @@ function Contact() {
       </a>
       <p className="contact-meta">
         Email: <a href={`mailto:${contactData.email}`}>{contactData.email}</a>
+        <br />
+        Phone: <a href={`tel:${contactData.phone}`}>{contactData.phone}</a>
       </p>
     </div>
   )
